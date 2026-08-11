@@ -1,3 +1,5 @@
+
+
 # ChronoStamp Hardhat Project
 
 This project includes a basic Hardhat use case. It comes with a sample contract, a test for that contract, and a Hardhat Ignition module that deploys that contract.
@@ -12,4 +14,7 @@ npx hardhat node
 npx hardhat ignition deploy ./ignition/modules/ChronoStamp.js
 ```
 
-## NEXT_PUBLIC_SIGNER_ADDRESS_PROD="0xCf29E1e0BA114C8D1d9d8D566f68e4eD52429f55"
+## Environment Variables
+```shell
+NEXT_PUBLIC_SIGNER_ADDRESS_PROD=0xCf29E1e0BA114C8D1d9d8D566f68e4eD52429f55
+```
